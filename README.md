@@ -11,4 +11,4 @@
 - `lab5/` — ЛР5 (вариант 15, «Корабль»): шаблоны проектирования (Factory Method, Decorator, Strategy), `tabulate`, TDD (`pytest`/`unittest` + `MagicMock`) и BDD (`behave`).
 - `lab6/` — ЛР6 (вариант 15, «Бот-тренажёр иностранных слов»): конечный автомат Мили из 3 состояний (`bot_fsm`, `console_bot.py`, `telegram_bot.py`, `pytest`).
 - `homework/` — ДЗ (вариант 4, «Хоккейные команды»): веб-скрапинг `scrapethissite.com` (`BeautifulSoup`) и разведочный анализ данных (`EDA` + графики).
-- `reports/` — отчёты по всем работам в формате `.docx`.
+- `reports/` — отчёты по всем работам в формате `.pdf`.
